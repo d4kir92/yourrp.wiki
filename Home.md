@@ -1,1 +1,1 @@
-Welcome to the GMOD-YourRP-unstable wiki!
+Welcome to the YourRP Wiki
